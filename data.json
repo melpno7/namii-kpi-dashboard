@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T21:37:44.262826Z",
-  "entry_count": 106,
+  "generated_at": "2026-11-30T22:51:06.593728Z",
+  "entry_count": 108,
   "cycle": {
     "month": "August 2026",
     "focus": "Ryyu launch + AEO alignment",
@@ -91,6 +91,30 @@
     }
   ],
   "entries": [
+    {
+      "entry": "Search Console Clicks \u2014 Last 30 days to Nov 30, 2026",
+      "metric": "Search Console Clicks",
+      "period": "2026-11-30",
+      "value": 14,
+      "target": null,
+      "status": "",
+      "channel": "Blog",
+      "source": "Website Analytics",
+      "unit": "#",
+      "notes": ""
+    },
+    {
+      "entry": "Blog Sessions \u2014 Last 30 days to Nov 30, 2026",
+      "metric": "Blog Sessions",
+      "period": "2026-11-30",
+      "value": 40,
+      "target": null,
+      "status": "",
+      "channel": "Blog",
+      "source": "Website Analytics",
+      "unit": "sessions",
+      "notes": ""
+    },
     {
       "entry": "Search Console Clicks \u2014 Last 30 days to Nov 23, 2026",
       "metric": "Search Console Clicks",
